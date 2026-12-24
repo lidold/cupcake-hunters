@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found | Cupcake Hunters</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;padding:24px;box-sizing:border-box;background:#FFF8F0;color:#5B416B;font:600 1.1rem/1.6 ui-rounded,system-ui,sans-serif}a{color:#6B46C9}</style>
+<script>
+var parts = location.pathname.split('/').filter(Boolean);
+var home = '/' + (parts[0] || '') + '/';
+var slug = (parts[1] || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+if (parts[1] && slug && slug !== parts[1]) location.replace(home + slug + '/' + location.search);
+addEventListener('DOMContentLoaded', function () { document.getElementById('home').href = home; });
+</script>
+</head>
+<body><p>This class page isn't here.<br><a id="home" href="/">Choose your class</a></p></body>
+</html>
