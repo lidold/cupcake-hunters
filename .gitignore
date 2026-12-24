@@ -1,0 +1,13 @@
+# Student data and local state must never reach the public repository
+inputs/
+state/
+*.xlsx
+*.xls
+*.csv
+*.docx
+Latest check report.txt
+master_prompt.md
+.claude/
+.DS_Store
+__pycache__/
+.venv/

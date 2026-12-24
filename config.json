@@ -1,0 +1,33 @@
+{
+  "site": {
+    "title": "Lido's Cupcake Hunters",
+    "tagline": "Little wins. Sweet rewards.",
+    "footer": "Made with ♡ by Lido | Be bold. Be kind.",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "theme": {
+    "pink": "#F8C8DC",
+    "lavender": "#DCC6F7",
+    "purple": "#A78BFA",
+    "cream": "#FFF8F0",
+    "plum": "#5B416B",
+    "gold": "#FFD98E"
+  },
+  "badges": [
+    { "min": 0, "name": "Future Cupcake Hunter", "icon": "🌱" },
+    { "min": 1, "name": "Sweet Starter", "icon": "🍬" },
+    { "min": 2, "name": "Cupcake Explorer", "icon": "🧭" },
+    { "min": 5, "name": "Cupcake Enthusiast", "icon": "💜" },
+    { "min": 10, "name": "Cupcake Champion", "icon": "🏆" },
+    { "min": 20, "name": "Cupcake Legend", "icon": "👑" }
+  ],
+  "podiumTitles": ["Cupcake Master", "Cupcake Champion", "Cupcake Superstar"],
+  "classMilestones": [50, 100, 250, 500, 750, 1000, 1500, 2000],
+  "trimesterGapDays": 28,
+  "trimesterNames": {},
+  "publish": {
+    "repository": "lidold/cupcake-hunters",
+    "branch": "gh-pages",
+    "url": "https://lidold.github.io/cupcake-hunters/"
+  }
+}
