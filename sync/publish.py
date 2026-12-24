@@ -143,7 +143,7 @@ def sync(force=False):
     status, digest = load_status(), None
     try:
         path, content, config, aliases, digest = load_inputs()
-        if digest == status.get("digest") and not force:
+        if digest == status.get("digest") and not status.get("lastError") and not force:
             return 0
         if digest == status.get("held") and not force:
             return 0  # a restore is active until the Excel file changes
